@@ -1,0 +1,6 @@
+{
+  "name": "BanglaCart One-Page E-commerce",
+  "description": "A modern, high-conversion one-page e-commerce landing page designed for the Bangladeshi market, featuring local payment methods and dual delivery options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
